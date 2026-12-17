@@ -82,3 +82,29 @@ original course submission source code.
 Data Science Student
 
 [GitHub Profile](https://github.com/AsimALmatrafi)
+
+## Data Visualization
+
+### Outlier Detection — Box Plot
+
+The visualization below highlights the distribution of numerical
+features and identifies potential outliers using the IQR method.
+
+![Outlier Detection](outliers_boxplot.png)
+
+### Key Findings
+
+- Improved data completeness from 95.24% to 100%.
+- Removed duplicate records.
+- Handled all missing values.
+- Identified an extreme salary value of 150,000.
+- Standardized inconsistent date formats.
+
+## Project Resources
+
+| Resource | Description |
+|----------|-------------|
+| [Original Dataset](sample_data.csv) | Raw dataset before cleaning |
+| [Cleaned Dataset](cleaned_data.csv) | Dataset after preprocessing |
+| [PDF Report](report.pdf) | Data quality analysis and visualizations |
+| [Video Demo](https://youtu.be/M3K2oop7e4k) | Project demonstration |
